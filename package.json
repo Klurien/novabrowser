@@ -1,6 +1,7 @@
 {
   "name": "novabrowser",
   "productName": "NovaBrowser",
+  "desktopName": "novabrowser.desktop",
   "version": "1.0.0",
   "description": "NovaBrowser — a fast, ad-free, Chromium-based browser with Brave-style shields and a memory-saving tab engine.",
   "main": "src/main/main.js",
@@ -43,6 +44,7 @@
     },
     "files": [
       "src/**/*",
+      "test/fixture.html",
       "assets/icon.png",
       "package.json",
       "LICENSE"
@@ -67,6 +69,7 @@
       ],
       "category": "Network;WebBrowser",
       "icon": "assets/icon.png",
+      "syncDesktopName": true,
       "synopsis": "Ad-free Chromium browser",
       "description": "NovaBrowser is a lightweight Chromium-based browser with built-in ad and tracker blocking, memory-saving tab hibernation and a responsive, touch-friendly interface."
     },
