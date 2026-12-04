@@ -11,6 +11,7 @@
   "scripts": {
     "start": "electron .",
     "smoke": "electron . --smoke-test",
+    "model:check": "node scripts/check-model-lock.js",
     "icons": "python3 scripts/make-icons.py",
     "dist": "electron-builder",
     "dist:linux": "electron-builder --linux AppImage",

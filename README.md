@@ -40,6 +40,19 @@ Run the automated smoke test (loads `example.com`, verifies the shields engine m
 npm run smoke
 ```
 
+### Development model lock
+
+The repository pins OpenCode's default coding model to **DeepSeek V4.1 Flash
+1017** (`opencode/deepseek-v4.1-flash-free`) — the top open-weight model on
+BenchLM's 3 December 2026 leaderboard. This is a development tool, not a
+NovaBrowser runtime dependency. The exact upstream revision, MIT license, and
+upgrade policy are in [`docs/DEVELOPMENT_MODEL.md`](docs/DEVELOPMENT_MODEL.md).
+Verify the pin with:
+
+```bash
+npm run model:check
+```
+
 ## Build installers
 
 ```bash

@@ -1,0 +1,31 @@
+{
+  "lockVersion": 1,
+  "lockedAt": "2026-12-04",
+  "runtime": {
+    "provider": "opencode",
+    "model": "deepseek-v4.1-flash-free",
+    "ref": "opencode/deepseek-v4.1-flash-free",
+    "cost": {
+      "input": 0,
+      "output": 0,
+      "currency": "USD",
+      "unit": "per_million_tokens"
+    }
+  },
+  "upstream": {
+    "name": "DeepSeek V4.1 Flash 1017",
+    "repository": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "revision": "08c8657f02291e11b6f6b63e0e16014f8e748518",
+    "released": "2026-10-17",
+    "license": "MIT",
+    "contextWindow": 1000000,
+    "weightsStorageBytes": 510750942072
+  },
+  "selection": {
+    "basis": "BenchLM open-weight leaderboard, 2026-12-03",
+    "overallScore": 70.3,
+    "codingScore": 77.6,
+    "source": "https://benchlm.ai/best/open-source"
+  }
+}
