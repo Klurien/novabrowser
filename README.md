@@ -4,6 +4,9 @@ A fast, ad-free browser built on the open-source **Chromium** engine, with Brave
 
 > **About the engine:** this repository builds a complete browser product on top of Chromium (via Electron). Compiling Chromium itself from source requires ~100–150 GB of disk and 16–32 GB of RAM; the machine this was built on has 42 GB free and 7 GB RAM, so a full engine compile is not physically possible there. The exact from-source recipe, including where to add native ad blocking and how to build for Android, is in [`docs/FULL_CHROMIUM_BUILD.md`](docs/FULL_CHROMIUM_BUILD.md).
 
+![NovaBrowser new tab](docs/screenshots/newtab.png)
+![NovaBrowser shields](docs/screenshots/shields.png)
+
 ---
 
 ## What you get
