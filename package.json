@@ -1,0 +1,117 @@
+{
+  "name": "novabrowser",
+  "productName": "NovaBrowser",
+  "version": "1.0.0",
+  "description": "NovaBrowser — a fast, ad-free, Chromium-based browser with Brave-style shields and a memory-saving tab engine.",
+  "main": "src/main/main.js",
+  "author": "NOVA Foundry",
+  "license": "MIT",
+  "type": "commonjs",
+  "scripts": {
+    "start": "electron .",
+    "smoke": "electron . --smoke-test",
+    "icons": "python3 scripts/make-icons.py",
+    "dist": "electron-builder",
+    "dist:linux": "electron-builder --linux AppImage",
+    "dist:win": "electron-builder --win nsis portable",
+    "dist:mac": "electron-builder --mac dmg zip"
+  },
+  "keywords": [
+    "browser",
+    "chromium",
+    "electron",
+    "adblock",
+    "privacy",
+    "brave"
+  ],
+  "dependencies": {
+    "@ghostery/adblocker-electron": "^2.20.3",
+    "cross-fetch": "^4.1.0",
+    "tldts": "^7.6.4"
+  },
+  "devDependencies": {
+    "electron": "^45.6.0",
+    "electron-builder": "^26.18.0"
+  },
+  "build": {
+    "appId": "io.novafoundry.novabrowser",
+    "productName": "NovaBrowser",
+    "copyright": "Copyright © 2026 NOVA Foundry",
+    "directories": {
+      "output": "dist",
+      "buildResources": "assets"
+    },
+    "files": [
+      "src/**/*",
+      "assets/icon.png",
+      "package.json",
+      "LICENSE"
+    ],
+    "artifactName": "NovaBrowser-${version}-${os}-${arch}.${ext}",
+    "linux": {
+      "target": [
+        {
+          "target": "AppImage",
+          "arch": [
+            "x64",
+            "arm64"
+          ]
+        },
+        {
+          "target": "deb",
+          "arch": [
+            "x64",
+            "arm64"
+          ]
+        }
+      ],
+      "category": "Network;WebBrowser",
+      "icon": "assets/icon.png",
+      "synopsis": "Ad-free Chromium browser",
+      "description": "NovaBrowser is a lightweight Chromium-based browser with built-in ad and tracker blocking, memory-saving tab hibernation and a responsive, touch-friendly interface."
+    },
+    "win": {
+      "target": [
+        {
+          "target": "nsis",
+          "arch": [
+            "x64",
+            "arm64"
+          ]
+        },
+        {
+          "target": "portable",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "icon": "assets/icon.png"
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "perMachine": false
+    },
+    "mac": {
+      "target": [
+        {
+          "target": "dmg",
+          "arch": [
+            "x64",
+            "arm64"
+          ]
+        },
+        {
+          "target": "zip",
+          "arch": [
+            "arm64"
+          ]
+        }
+      ],
+      "category": "public.app-category.browser",
+      "icon": "assets/icon.png",
+      "hardenedRuntime": true
+    }
+  }
+}
